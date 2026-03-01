@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPTIMUS AI CHATBOT</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Markdown + Code Highlight -->
+<link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/plugins/autoloader/prism-autoloader.min.js"></script>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🤖 OPTIMUS AI</h2>
+        <button onclick="newChat()">+ New Chat</button>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat-area">
+
+        <div class="chat-header">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <span class="dot"></span> OPTIMUS
+        </div>
+
+        <div id="chat-box"></div>
+
+        <!-- INPUT -->
+        <div class="input-area">
+            <input type="text"
+                   id="userInput"
+                   placeholder="Send a message..."
+                   onkeydown="handleKey(event)">
+            <button onclick="sendMessage()" class="send-btn" type="button">➤</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
